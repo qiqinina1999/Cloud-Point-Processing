@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 
 ## Datasets
 
-file_path = "/content/drive/MyDrive/Python/airplane_ply/363_bulge.ply"
+file_path = "airplane_ply/363_bulge.ply"
 pcd = o3d.io.read_point_cloud(file_path)
 
 ## Down Sampling
