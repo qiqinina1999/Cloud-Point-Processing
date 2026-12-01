@@ -10,7 +10,7 @@ from plotly.subplots import make_subplots
 
 ## Datasets
 
-data_dir = "/content/drive/MyDrive/Python/airplane_pcd/train/"
+data_dir = "airplane_pcd/train/"
 output_dir = data_dir + "train_processed"
 os.makedirs(output_dir, exist_ok=True)
 
