@@ -8,7 +8,7 @@ import copy
 
 ## Datasets
 
-file_path = "/content/drive/MyDrive/Python/airplane_ply/60_template.ply"
+file_path = "airplane_ply/60_template.ply"
 pcd = o3d.io.read_point_cloud(file_path)
 print(pcd.has_normals())
 pcd.estimate_normals(
