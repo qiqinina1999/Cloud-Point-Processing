@@ -1,5 +1,5 @@
 """
-Project: Surface Analysi
+Project: Surface Analysis
 Dataset: Surface Topography Challenge: smooth 1st CrN sample
 Description:
 This project analyzed surface topography using point cloud coordinates, including maximum elevation identification and height deviation profiles to examine local surface variations.
