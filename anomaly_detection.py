@@ -1,3 +1,10 @@
+"""
+Project: Anomaly Detection
+Dataset: Real3D-AD (Airplane)
+Description:
+This project developed a custom Point Cloud AutoEncoder for anomaly detection using Chamfer Distance and a Memory Bank to identify abnormal regions.
+"""
+
 pip install open3d
 
 import os
