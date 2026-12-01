@@ -11,17 +11,13 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  •  Geometric Comparison of Good, Bulge, and Template Point Clouds
 
-<p align="center">
   <img src="Figure/Point Cloud Visualization.png">
-</p>
 
 ## 2.Voxel Downsampling
 
  • Voxel-based Point Cloud Downsampling (Voxel Sizes: 0.1, 0.5, 1.0)
 
- <p align="center">
   <img src="Figure/Voxel Downsampling.png">
-</p>
 
 ## 3.Normal Angle Difference
 
@@ -31,9 +27,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  • 3D Normal Vector Visualization
 
-  <p align="center">
   <img src="Figure/Normal Angle Difference.png">
-</p>
  
  ## 4. Statistical Outlier Removal (SOR)
  
@@ -43,10 +37,8 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  • Noise and Outlier Detection and Filtering
  
-   <p align="center">
   <img src="Figure/SOR.png">
-</p>
-
+  
  ## 5. ICP + PCA
  
  • Principal Component Analysis (PCA)
@@ -54,10 +46,8 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Iterative Closest Point (ICP) Registration
  
  • Point Cloud Alignment and Geometric Comparison
-
-    <p align="center">
+ 
   <img src="Figure/ICP_PCA.png">
-</p>
 
   ## 6. Surface Analysis
  
@@ -69,13 +59,11 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  • Local Height Deviation Profile Analysis
 
-    <p align="center">
   <img src="Figure/Surface Analysis_1.png">
 
   <img src="Figure/Surface Analysis_2.png">
 
   <img src="Figure/Surface Analysis_3.png">
-</p>
 
   ## 7. Anomaly Detection
  
