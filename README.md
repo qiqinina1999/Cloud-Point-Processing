@@ -44,7 +44,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Noise and Outlier Detection and Filtering
  
    <p align="center">
-  <img src="Figure/SOR.jpg">
+  <img src="Figure/SOR.PNG">
 </p>
 
  ## 5. ICP + PCA
@@ -56,7 +56,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Point Cloud Alignment and Geometric Comparison
 
     <p align="center">
-  <img src="Figure/ICP PCA.jpg">
+  <img src="Figure/ICP PCA.PNG">
 </p>
 
   ## 6. Surface Analysis
@@ -70,7 +70,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Local Height Deviation Profile Analysis
 
     <p align="center">
-  <img src="Figure/Surface Analysis_1.jpg">
+  <img src="Figure/Surface Analysis_1.PNG">
 </p>
 
     <p align="center">
@@ -78,7 +78,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
 </p>
 
     <p align="center">
-  <img src="Figure/Surface Analysis_3.jpg">
+  <img src="Figure/Surface Analysis_3.PNG">
 </p>
 
   ## 7. Anomaly Detection
@@ -94,7 +94,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Point-level Anomaly Scoring and 3D Heatmap Visualization
 
      <p align="center">
-  <img src="Figure/Anomaly Detection.jpg">
+  <img src="Figure/Anomaly Detection.PNG">
 </p>
  
 # Topic
