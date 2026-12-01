@@ -19,6 +19,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
 
  • Voxel-based Point Cloud Downsampling (Voxel Sizes: 0.1, 0.5, 1.0)
 
+ <p align="center">
+  <img src="Figure/Voxel Downsampling.jpg">
+</p>
+
 ## 3.Normal Angle Difference
 
  • Voxel Downsampling (Voxel Size = 1)
