@@ -2,7 +2,8 @@
 Project: Anomaly Detection
 Dataset: Real3D-AD (Airplane)
 Description:
-This project developed a custom Point Cloud AutoEncoder for anomaly detection using Chamfer Distance and a Memory Bank to identify abnormal regions.
+This project built a custom PointNet-like AutoEncoder using PyTorch, with MLP layers and max pooling for feature extraction.
+Then applied Chamfer Distance for point cloud reconstruction, a Memory Bank with nearest-neighbor distance for anomaly scoring, and point-level score mapping for 3D anomaly heatmap visualization.
 """
 
 pip install open3d
