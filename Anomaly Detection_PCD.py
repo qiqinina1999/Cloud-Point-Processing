@@ -4,6 +4,7 @@ Dataset: Real3D-AD (Airplane)
 Description:
 This project built a custom PointNet-like AutoEncoder using PyTorch, with MLP layers and max pooling for feature extraction.
 Then applied Chamfer Distance for point cloud reconstruction, a Memory Bank with nearest-neighbor distance for anomaly scoring, and point-level score mapping for 3D anomaly heatmap visualization.
+AUROC (Area Under the Receiver Operating Characteristic Curve) = 0.726
 """
 
 pip install open3d
