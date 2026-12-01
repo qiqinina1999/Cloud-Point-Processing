@@ -20,7 +20,7 @@ train_files = [
     "446_template.pcd",
     "60_template.pcd"
 ]
-test_file = "/content/drive/MyDrive/Python/airplane_pcd/test/363_bulge_cut.pcd"
+test_file = "airplane_pcd/test/363_bulge_cut.pcd"
 num_group_training=8192
 group_size_training=32
 num_group_test=8192
