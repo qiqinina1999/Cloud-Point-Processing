@@ -12,7 +12,7 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
 
 ## 2.Voxel Downsampling
 
- • Feature engineering (Title, Deck, Family Size)
+ • Voxel-based Point Cloud Downsampling
 
  • Categorical Encoding and Feature Selection
 
