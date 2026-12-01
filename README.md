@@ -56,7 +56,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Point Cloud Alignment and Geometric Comparison
 
     <p align="center">
-  <img src="Figure/ICP PCA.png">
+  <img src="Figure/ICP_PCA.png">
 </p>
 
   ## 6. Surface Analysis
