@@ -16,15 +16,37 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
 
 ## 3.Normal Angle Difference
 
- • Time-based feature extraction
+ • Voxel Downsampling (Voxel Size = 1)
  
- • Geographic distance calculation
+ • Surface Normal Estimation using KNN (K=10, 30, 50)
  
- • Gradient Boosting Regression
+ • 3D Normal Vector Visualization
+ 
+ ## 4. Statistical Outlier Removal (SOR)
+ 
+ • Statistical Outlier Removal (SOR)
+ 
+ • Neighboring Point Distance Calculation
+ 
+ • Noise and Outlier Detection and Filtering
 
- ## 4. Face Recognition using Backpropagation Neural Network(BPNN) 
+ ## 5. Statistical Outlier Removal
  
- **Main Program: BPNN_ORL.m**
+ • Feedforward Neural Network
+ 
+ • Backpropagation Algorithm
+ 
+ • Adaptive Learning Rate
+
+  ## 6. Statistical Outlier Removal
+ 
+ • Feedforward Neural Network
+ 
+ • Backpropagation Algorithm
+ 
+ • Adaptive Learning Rate
+
+  ## 7. Statistical Outlier Removal
  
  • Feedforward Neural Network
  
