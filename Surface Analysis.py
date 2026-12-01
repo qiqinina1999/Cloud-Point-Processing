@@ -1,3 +1,10 @@
+"""
+Project: Surface Analysi
+Dataset: Surface Topography Challenge: smooth 1st CrN sample
+Description:
+This project analyzed surface topography using point cloud coordinates, including maximum elevation identification and height deviation profiles to examine local surface variations.
+"""
+
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
