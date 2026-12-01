@@ -1,5 +1,5 @@
 """
-Project: Anomaly Detection
+Project: Anomaly Detection using PCD datasets
 Dataset: Real3D-AD (Airplane)
 Description:
 This project built a custom PointNet-like AutoEncoder using PyTorch, with MLP layers and max pooling for feature extraction.
