@@ -1,3 +1,12 @@
+"""
+Project: Iterative Closest Point (ICP) + Principal Component Analysis (PCA)
+Dataset: Real3D-AD (Airplane)
+Description:
+This project applied Iterative Closest Point (ICP) for point cloud registration and alignment, followed by Principal Component Analysis (PCA) to extract principal directions and analyze geometric differences between point clouds.
+
+"""
+
+
 !pip install open3d
 
 ## Datasets
