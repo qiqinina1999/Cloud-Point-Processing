@@ -71,13 +71,9 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
 
     <p align="center">
   <img src="Figure/Surface Analysis_1.png">
-</p>
 
-    <p align="center">
   <img src="Figure/Surface Analysis_2.png">
-</p>
 
-    <p align="center">
   <img src="Figure/Surface Analysis_3.png">
 </p>
 
