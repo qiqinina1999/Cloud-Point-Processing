@@ -77,7 +77,7 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  • Point-level Anomaly Scoring and 3D Heatmap Visualization
 
-  <img src="Figure/Point Cloud Anomaly Detection.png",width="500">
+  <td><img src="Figure/Cloud Point Anomaly Detection.png" width="500"></td>
  
 # Topic
 
