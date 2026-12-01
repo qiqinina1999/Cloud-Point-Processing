@@ -7,9 +7,9 @@ import numpy as np
 from plotly.subplots import make_subplots
 import plotly.graph_objects as go
 
-file_template_path = "/content/drive/MyDrive/Python/airplane_ply/60_template.ply"
-file_good_path = "/content/drive/MyDrive/Python/airplane_ply/67_good.ply"
-file_bulge_path = "/content/drive/MyDrive/Python/airplane_ply/363_bulge.ply"
+file_template_path = "airplane_ply/60_template.ply"
+file_good_path = "airplane_ply/67_good.ply"
+file_bulge_path = "airplane_ply/363_bulge.ply"
 
 pcd_template = o3d.io.read_point_cloud(file_template_path)
 points_template = np.asarray(pcd_template.points)
