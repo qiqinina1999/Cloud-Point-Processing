@@ -30,6 +30,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Surface Normal Estimation using KNN (K=10, 30, 50)
  
  • 3D Normal Vector Visualization
+
+  <p align="center">
+  <img src="Figure/Normal Angle Difference.jpg">
+</p>
  
  ## 4. Statistical Outlier Removal (SOR)
  
@@ -38,6 +42,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Neighboring Point Distance Calculation
  
  • Noise and Outlier Detection and Filtering
+ 
+   <p align="center">
+  <img src="Figure/SOR.jpg">
+</p>
 
  ## 5. ICP + PCA
  
@@ -46,6 +54,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Iterative Closest Point (ICP) Registration
  
  • Point Cloud Alignment and Geometric Comparison
+
+    <p align="center">
+  <img src="Figure/ICP PCA.jpg">
+</p>
 
   ## 6. Surface Analysis
  
@@ -56,6 +68,18 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Surface Roughness and Deviation Analysis
  
  • Local Height Deviation Profile Analysis
+
+    <p align="center">
+  <img src="Figure/Surface Analysis_1.jpg">
+</p>
+
+    <p align="center">
+  <img src="Figure/Surface Analysis_2.jpg">
+</p>
+
+    <p align="center">
+  <img src="Figure/Surface Analysis_3.jpg">
+</p>
 
   ## 7. Anomaly Detection
  
@@ -68,6 +92,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  • Memory Bank and Nearest Neighbor Feature Matching
  
  • Point-level Anomaly Scoring and 3D Heatmap Visualization
+
+     <p align="center">
+  <img src="Figure/Anomaly Detection.jpg">
+</p>
  
 # Topic
 
