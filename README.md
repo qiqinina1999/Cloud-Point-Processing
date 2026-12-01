@@ -4,7 +4,7 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
 # Project
 ## 1.Point Cloud Visualization
 
- •  PLY Datasets Loading and Processing
+ •  PLY Point Cloud Datasets Loading and Processing
  
  •  3D Scatter Plot Visualization
  
@@ -30,29 +30,33 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
  
  • Noise and Outlier Detection and Filtering
 
- ## 5. Statistical Outlier Removal
+ ## 5. ICP + PCA
  
- • Feedforward Neural Network
+ • Principal Component Analysis (PCA)
  
- • Backpropagation Algorithm
+ • Iterative Closest Point (ICP) Registration
  
- • Adaptive Learning Rate
+ • Point Cloud Alignment and Geometric Comparison
 
-  ## 6. Statistical Outlier Removal
+  ## 6. Surface Analysis
  
- • Feedforward Neural Network
+ • XYZ Point Cloud Datasets Loading and Processing
  
- • Backpropagation Algorithm
+ • Maximum Elevation Identification
  
- • Adaptive Learning Rate
+ • Surface Height Deviation Profile Analysis
 
-  ## 7. Statistical Outlier Removal
+  ## 7. Anomaly Detection
  
- • Feedforward Neural Network
+ • PCD Point Cloud Datasets Loading and Processing
  
- • Backpropagation Algorithm
+ • Custom PointNet-like AutoEncoder using MLP and Max Pooling
  
- • Adaptive Learning Rate
+ • Chamfer Distance for point cloud reconstruction
+
+ • Memory Bank and Nearest Neighbor Feature Matching
+ 
+ • Point-level Anomaly Scoring and 3D Heatmap Visualization
  
 # Topic
 Machine Learning Fundamentals
