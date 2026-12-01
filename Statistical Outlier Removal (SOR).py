@@ -1,3 +1,10 @@
+"""
+Project: Statistical Outlier Removal (SOR)
+Dataset: Real3D-AD (Airplane)
+Description:
+This project applied Statistical Outlier Removal (SOR) to identify and remove noisy points based on the average distances to neighboring points and statistical distance thresholds.
+"""
+
 !pip install open3d
 
 import open3d as o3d
