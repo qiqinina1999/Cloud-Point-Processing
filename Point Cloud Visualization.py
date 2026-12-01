@@ -2,7 +2,7 @@
 Project: Point Cloud Visualization
 Dataset: Real3D-AD (Airplane)
 Description:
-This project processed point cloud coordinates by subtracting the centroid to center each point cloud at the origin and used Plotly 3D scatter plots with consistent color scales and axis ranges to visualize and compare point cloud geometry.
+This project processed PLY point clouds using Open3D, analyzed point counts and XYZ coordinate ranges, and created 3D scatter plots to compare Good, Bulge, and Template point clouds.
 """
 
 !pip install open3d
