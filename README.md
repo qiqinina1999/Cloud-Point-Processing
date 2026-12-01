@@ -11,6 +11,10 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  •  Geometric Comparison of Good, Bulge, and Template Point Clouds
 
+<p align="center">
+  <img src="Figure/Point Cloud Visualization.jpg" width="500">
+</p>
+
 ## 2.Voxel Downsampling
 
  • Voxel-based Point Cloud Downsampling (Voxel Sizes: 0.1, 0.5, 1.0)
