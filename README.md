@@ -12,13 +12,9 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
 
 ## 2.Voxel Downsampling
 
- • Voxel-based Point Cloud Downsampling
+ • Voxel-based Point Cloud Downsampling (Voxel Sizes: 0.1, 0.5, 1.0)
 
- • Categorical Encoding and Feature Selection
-
- • Random Forest Classification
-
-## 3.Taxi Fare Prediciton
+## 3.Normal Angle Difference
 
  • Time-based feature extraction
  
