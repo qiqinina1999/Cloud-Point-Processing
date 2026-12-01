@@ -77,7 +77,8 @@ This project focuses on 3D point cloud processing, geometric and surface analysi
  
  • Point-level Anomaly Scoring and 3D Heatmap Visualization
 
-
+ • AUROC = 0.726, Model has Fair or Acceptable Predictive Ability
+ 
  <img src="Figure/Anomaly Detection_1.png">
 
  
