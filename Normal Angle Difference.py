@@ -1,3 +1,10 @@
+"""
+Project: Normal Angle Difference
+Dataset: Real3D-AD (Airplane)
+Description:
+This project estimated surface normals using K-Nearest Neighbors (KNN) with different neighborhood sizes (K=10, K=30 and K=50), then calculated angular differences using dot products and inverse cosine to evaluate local surface geometry variations.
+"""
+
 !pip install open3d
 
 import open3d as o3d
