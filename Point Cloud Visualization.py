@@ -1,3 +1,10 @@
+"""
+Project: Point Cloud Visualization
+Dataset: Real3D-AD (Airplane)
+Description:
+This project processed point cloud coordinates by subtracting the centroid to center each point cloud at the origin and used Plotly 3D scatter plots with consistent color scales and axis ranges to visualize and compare point cloud geometry.
+"""
+
 !pip install open3d
 
 import open3d as o3d
