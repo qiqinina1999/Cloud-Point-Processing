@@ -4,7 +4,7 @@ import plotly.graph_objects as go
 
 ## Datasets
 
-file_path =  "/content/drive/MyDrive/Python/ce-66ke3/0-crn-sb1xyz.XYZ"
+file_path =  "ce-66ke3/0-crn-sb1xyz.XYZ"
 df = pd.read_csv(
     file_path,
     sep=r"\s+",
