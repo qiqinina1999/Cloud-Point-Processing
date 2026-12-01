@@ -1,3 +1,10 @@
+"""
+Project: Voxel Downsampling
+Dataset: Real3D-AD (Airplane)
+Description:
+This project applied voxel-based downsampling (voxel size = 0.1, 0.5, 1) by dividing the point cloud into 3D grid cells and replacing points within each voxel with their average position to reduce data density while retaining overall geometry.
+"""
+
 !pip install open3d
 
 import open3d as o3d
