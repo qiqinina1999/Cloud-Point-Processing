@@ -4,13 +4,13 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
 # Project
 ## 1.Point Cloud Visualization
 
- •  Point Cloud Centroid Calculation and Coordinate Centering
+ •  PLY Datasets Loading and Processing
+ 
+ •  3D Scatter Plot Visualization
+ 
+ •  Geometric Comparison of Good, Bulge, and Template Point Clouds
 
- • Linear Regression, Lasso, Gradient Boosting, and Random Forest
-
- • Weighted Model Blending
-
-## 2.Titanic Survival Prediction
+## 2.Voxel Downsampling
 
  • Feature engineering (Title, Deck, Family Size)
 
