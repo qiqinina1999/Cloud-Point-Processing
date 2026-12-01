@@ -1,5 +1,6 @@
-# Cloud-Point-Processing-
-This project focuses on 3D point cloud processing, surface analysis, and anomaly detection. It explores geometric feature extraction, point cloud reconstruction, and machine learning approaches for identifying surface anomalies.
+# Cloud-Point-Processing
+
+This project focuses on 3D point cloud processing, geometric and surface analysis, and anomaly detection using different point cloud file formats (PLY, PCD, and XYZ). It explores point cloud preprocessing, geometric feature extraction, surface deviation analysis, and deep learning-based approaches for identifying anomalies.
 
 # Project
 ## 1.Point Cloud Visualization
@@ -42,9 +43,11 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
  
  • XYZ Point Cloud Datasets Loading and Processing
  
- • Maximum Elevation Identification
+ • Least Squares Plane Fitting
+
+ • Surface Roughness and Deviation Analysis
  
- • Surface Height Deviation Profile Analysis
+ • Local Height Deviation Profile Analysis
 
   ## 7. Anomaly Detection
  
@@ -59,29 +62,30 @@ This project focuses on 3D point cloud processing, surface analysis, and anomaly
  • Point-level Anomaly Scoring and 3D Heatmap Visualization
  
 # Topic
-Machine Learning Fundamentals
 
-Data Preprocessing
+Point Cloud Processing
 
-Regression and Classification
+3D Geometric Analysis
 
-Model Training and Prediction
+Point Cloud Filtering and Downsampling
 
-Ensemble Learning
+Surface Normal Estimation
 
-Model Performance Evaluation
+Point Cloud Registration and Alignment
+
+Surface Deviation and Roughness Analysis
+
+Point Cloud Anomaly Detection
 
 # Tools
 **Python**
 
 • NumPy
 
+• Open3D
+
 • Pandas
 
-• Matplotlib
+• Plotly
 
-• Scikit-learn
-
-**MATLAB**
-
-• Neural Network Implementation
+• PyTorch
